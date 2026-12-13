@@ -2,6 +2,8 @@
 
 # AI GoGo
 
+**[Play in your browser](https://mitchell-d00.github.io/AI-GoGo/)**
+
 A Go game in a single HTML file. Each side picks an AI as its token — OpenAI,
 Grok, Copilot, Meta, Gemini or Claude — and the stones carry that token. Play
 against the computer, or with two people on one screen.
@@ -9,10 +11,6 @@ against the computer, or with two people on one screen.
 ## Play
 
 Open `index.html` in any browser. There is nothing to install or build.
-
-To put it online, turn on GitHub Pages for this repository (Settings → Pages →
-deploy from the `main` branch, root folder). The game will be served at
-`https://<your-username>.github.io/<repo-name>/`.
 
 ## How it works
 
